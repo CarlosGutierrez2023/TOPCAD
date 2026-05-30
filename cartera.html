@@ -612,15 +612,7 @@ $('btnWord').onclick=()=>{
     table.firmas{margin-top:40px;}
     table.firmas td{text-align:center;font-size:9pt;padding:8px;width:33%;}
     .pagebreak{page-break-before:always;}
-  </style></head><body>${body}
-<a id="topcadBack" href="index.html" aria-label="Volver al menú">
-<svg viewBox="0 0 24 24" fill="none" stroke="#7ed957" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
-Menú</a>
-
-<script>
-if ('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
-</script>
-</body></html>`;
+  </style></head><body>${body}</body></html>`;
 
   const npn=new Date().toISOString().slice(0,10);
   const suf = scope==='gnss' ? 'GNSS' : scope==='opt' ? 'Optica' : 'GNSS-Optica';
@@ -674,6 +666,14 @@ $('fileLoad').onchange=e=>{
 
 /* ============ INIT ============ */
 renderGnss(); renderOpt(); updateCounts();
+</script>
+
+<a id="topcadBack" href="index.html" aria-label="Volver al menú">
+<svg viewBox="0 0 24 24" fill="none" stroke="#7ed957" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+Menú</a>
+
+<script>
+if ('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 </script>
 </body>
 </html>
